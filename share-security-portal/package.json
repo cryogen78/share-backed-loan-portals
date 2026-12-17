@@ -1,0 +1,35 @@
+{
+  "name": "share-security-portal",
+  "version": "2.0.0",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:cluster": "node src/cluster.js",
+    "reset-password": "node scripts/reset-password.js",
+    "issue-passwords": "node scripts/issue-passwords.js",
+    "make-hash": "node scripts/make-hash.js",
+    "preflight": "node scripts/preflight.js",
+    "make-auditor": "node scripts/make-auditor.js",
+    "db-check": "node scripts/db-check.js",
+    "v2-check": "node scripts/v2-check.js",
+    "test": "node tests/price-lock.test.js && node tests/delete-authorized.test.js && node tests/checker-bulk.test.js",
+    "test:ui": "node tests/ui.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "msnodesqlv8": "^4.2.1",
+    "mssql": "^11.0.1",
+    "zod": "^3.24.1"
+  },
+  "description": "Sample Co-operative Bank - Share-backed loan security entry portal"
+}

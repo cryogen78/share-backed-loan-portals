@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+out/
+daemon/
+*.log
+*.csv
+*.xlsx
+*.zip
+*password*.txt
+.DS_Store

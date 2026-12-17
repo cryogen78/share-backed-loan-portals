@@ -1,0 +1,36 @@
+{
+  "name": "share-value-portal",
+  "version": "2.0.0",
+  "description": "Sample Co-operative Bank - Share Value & Margin portal",
+  "main": "src/server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "db-check": "node scripts/v2-check.js",
+    "issue-passwords": "node scripts/issue-passwords.js",
+    "test": "node tests/calc.test.js && node tests/reports.test.js && node tests/ltv.test.js",
+    "test:ui": "node tests/ui.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.2",
+    "helmet": "^8.3.0",
+    "mssql": "^12.7.13",
+    "pdfkit": "^0.20.2",
+    "zod": "^4.6.7"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

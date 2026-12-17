@@ -1,0 +1,29 @@
+/* Account history window / section (shared by both portals) */
+body.ah-page,.ah-main{font-family:"Segoe UI",Roboto,Arial,sans-serif;color:#2b2118}
+.ah-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px;background:#c97a2b;color:#fff}
+.ah-brand{font-weight:700;font-size:15px}.ah-brand small{font-weight:400;margin-left:8px;opacity:.9}.ah-logo{display:inline-block;background:#fff;color:#c97a2b;border-radius:6px;padding:2px 7px;margin-right:8px;font-weight:800}
+.ah-tools{display:flex;gap:8px}
+.ah-main{padding:14px 16px;background:#fffaf6;min-height:100vh}
+.ah-main h1{font-size:20px;margin:0 0 2px}.ah-main h2{font-size:16px;margin:22px 0 8px}
+.ah-sub{font-size:12.5px;color:#6b5b4f;margin:4px 0 8px}
+.ah-warn{background:#fff1d6;border:1px solid #f0c36d;color:#7a4b00;border-radius:8px;padding:9px 12px;margin:10px 0}
+.ah-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.ah-in{padding:6px 9px;border:1px solid #d9b999;border-radius:6px;background:#fff;font-size:13px;min-width:200px}
+.ah-chk{font-size:13px;color:#4a3f36}
+.ah-btn{padding:6px 12px;border:1px solid #b9651b;background:#fff;color:#8a4a10;border-radius:6px;font-size:13px;cursor:pointer}.ah-btn:hover{background:#fff1e3}.ah-btn.sm{padding:3px 9px;font-size:12px}
+.ah-tw{overflow:auto;border:1px solid #f0d9c8;border-radius:8px;background:#fff;max-height:62vh}
+.ah-t{border-collapse:collapse;width:100%;font-size:12.5px}
+.ah-t th{position:sticky;top:0;background:#c97a2b;color:#fff;text-align:left;padding:7px 8px;white-space:nowrap;font-weight:600}
+.ah-t td{padding:6px 8px;border-bottom:1px solid #f2e4d6;vertical-align:top;white-space:nowrap}
+.ah-t td.det{white-space:normal;min-width:260px;max-width:420px}.ah-t td.n,.ah-t th.n{text-align:right}
+.ah-t tr:nth-child(even) td{background:#fffaf5}.ah-t tr.gone td{color:#9b1c13}.ah-t tr.noratio td{color:#6b5b4f}
+.ah-t td.bad{color:#9b1c13;font-weight:700;background:#fde2e0}.ah-empty{text-align:center;color:#6b5b4f;padding:18px}
+.ah-chip{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11.5px;font-weight:600;background:#efe8e2;color:#4a3f36}
+.ah-chip.t-ADDED,.ah-chip.t-RESTORED{background:#ddf3e4;color:#14532d}.ah-chip.t-AUTHORIZED{background:#d6ecf7;color:#0b4a6f}.ah-chip.t-DELETED{background:#fde2e0;color:#9b1c13}
+.ah-chip.t-UPLOAD{background:#fff1d6;color:#7a4b00}.ah-chip.t-PRICE_CHANGED,.ah-chip.t-UNITS_CHANGED,.ah-chip.t-EDITED{background:#f3e4ff;color:#5b2a86}.ah-chip.t-DBEDIT{background:#ffe0c2;color:#7a3a00}
+.ah-cmds{background:#fff;border:1px solid #f0d9c8;border-radius:8px;padding:6px 14px 14px;margin-top:14px}
+.ah-steps{margin:6px 0 10px 18px;padding:0;font-size:13px;line-height:1.5}
+.ah-actions{margin:6px 0}
+.ah-cmd{border:1px solid #f0d9c8;border-radius:6px;margin:8px 0;padding:4px 10px;background:#fffdfb}.ah-cmd summary{cursor:pointer;font-weight:600;font-size:13px;padding:4px 0}
+.ah-cmd pre{background:#2b2118;color:#ffe9d2;padding:10px 12px;border-radius:6px;overflow:auto;font-size:12.5px;line-height:1.45;margin:6px 0 4px;white-space:pre}
+@media print{.ah-top .ah-tools,.ah-bar,.ah-cmds{display:none}.ah-tw{max-height:none;overflow:visible}}
